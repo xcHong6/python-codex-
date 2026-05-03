@@ -1,0 +1,74 @@
+{
+  "e64dd2ba7a9321d3460e6b2e5d29ed2a1e3b0872419730981eb00f678acf2a8a": {
+    "hash": "e64dd2ba7a9321d3460e6b2e5d29ed2a1e3b0872419730981eb00f678acf2a8a",
+    "original_filename": "3840px-Vincent_van_Gogh_-_The_Prison_Courtyard_(1890).jpg",
+    "archived_filename": "3840px-Vincent_van_Gogh_-_The_Prison_Courtyard_(1890).jpg",
+    "output_filename": "3840px-Vincent_van_Gogh_-_The_Prison_Courtyard_(1890).png",
+    "status": "done",
+    "processed_at": "2026-05-03T00:25:48.446338+00:00",
+    "source_size": {
+      "width": 3840,
+      "height": 4844
+    },
+    "target_size": {
+      "width": 1440,
+      "height": 3200
+    }
+  },
+  "25248f2186c831a94ddfae3c03326d764630541582f73e20d73c39f5d2d1658d": {
+    "hash": "25248f2186c831a94ddfae3c03326d764630541582f73e20d73c39f5d2d1658d",
+    "original_filename": "Roses_-_Vincent_van_Gogh.jpg",
+    "failed_filename": "Roses_-_Vincent_van_Gogh.jpg",
+    "status": "failed",
+    "error": "Image size (259063864 pixels) exceeds limit of 178956970 pixels, could be decompression bomb DOS attack.",
+    "failed_at": "2026-05-03T00:26:37.040560+00:00"
+  },
+  "af964213150fd0b2fe2e1edcc8a2b78e7362473ab65972b7d5e77518c59fa0ad": {
+    "hash": "af964213150fd0b2fe2e1edcc8a2b78e7362473ab65972b7d5e77518c59fa0ad",
+    "original_filename": "Van_Gogh_-_Vase_of_Roses.jpg",
+    "archived_filename": "Van_Gogh_-_Vase_of_Roses.jpg",
+    "output_filename": "Van_Gogh_-_Vase_of_Roses.png",
+    "status": "done",
+    "processed_at": "2026-05-03T00:26:40.313874+00:00",
+    "source_size": {
+      "width": 4582,
+      "height": 5724
+    },
+    "target_size": {
+      "width": 1440,
+      "height": 3200
+    }
+  },
+  "e4b0ab703917993969c1041c0d0ee2c6e79e40dd20d5ab22b87294a888c93f6e": {
+    "hash": "e4b0ab703917993969c1041c0d0ee2c6e79e40dd20d5ab22b87294a888c93f6e",
+    "original_filename": "vangogh.png",
+    "archived_filename": "vangogh.png",
+    "output_filename": "vangogh.png",
+    "status": "done",
+    "processed_at": "2026-05-03T00:26:43.451568+00:00",
+    "source_size": {
+      "width": 3382,
+      "height": 2114
+    },
+    "target_size": {
+      "width": 1440,
+      "height": 3200
+    }
+  },
+  "414c30dfaace9004f1d42c1a76fc6405f03396d1b54d92d68b491f26ab1dea1a": {
+    "hash": "414c30dfaace9004f1d42c1a76fc6405f03396d1b54d92d68b491f26ab1dea1a",
+    "original_filename": "VanGogh-Irises_3 - 副本.jpg",
+    "archived_filename": "VanGogh-Irises_3 - 副本.jpg",
+    "output_filename": "VanGogh-Irises_3 - 副本.png",
+    "status": "done",
+    "processed_at": "2026-05-03T00:26:46.405831+00:00",
+    "source_size": {
+      "width": 2480,
+      "height": 3122
+    },
+    "target_size": {
+      "width": 1440,
+      "height": 3200
+    }
+  }
+}
