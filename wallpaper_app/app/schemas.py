@@ -25,6 +25,11 @@ class PipelineResult:
     source_path: Path
     output_path: Optional[Path] = None
     output_filename: Optional[str] = None
+    output_dir: Optional[Path] = None
+    preview_path: Optional[Path] = None
+    preview_filename: Optional[str] = None
+    mask_path: Optional[Path] = None
+    mask_filename: Optional[str] = None
     width: Optional[int] = None
     height: Optional[int] = None
     error: Optional[str] = None

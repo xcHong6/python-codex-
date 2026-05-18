@@ -7,11 +7,13 @@ from watchdog.observers import Observer
 
 from app.config import (
     ARCHIVE_DIR,
+    BACKGROUND_FILL_MODE,
     FAILED_DIR,
     INPUT_DIR,
     PROCESSED_JSON,
     TARGET_HEIGHT,
     TARGET_WIDTH,
+    WALLPAPER_PROCESS_MODE,
     WATCH_STABLE_CHECK_INTERVAL_SECONDS,
     WATCH_STABLE_CHECKS,
 )
@@ -56,6 +58,7 @@ class WallpaperInputHandler(FileSystemEventHandler):
             return
 
         print(f"开始处理：{file_path.name}")
+        print(f"使用 {WALLPAPER_PROCESS_MODE} 模式处理")
         result = process_image_to_wallpaper(file_path)
 
         if result.success:
@@ -67,7 +70,12 @@ class WallpaperInputHandler(FileSystemEventHandler):
                     "original_filename": file_path.name,
                     "archived_filename": archived_path.name,
                     "output_filename": result.output_filename,
+                    "output_dir": str(result.output_dir) if result.output_dir else None,
+                    "preview_filename": result.preview_filename,
+                    "mask_filename": result.mask_filename,
                     "status": "done",
+                    "process_mode": WALLPAPER_PROCESS_MODE,
+                    "background_fill_mode": BACKGROUND_FILL_MODE,
                     "processed_at": utc_now_iso(),
                     "source_size": {
                         "width": result.width,
